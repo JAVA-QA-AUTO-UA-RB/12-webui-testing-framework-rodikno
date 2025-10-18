@@ -17,6 +17,7 @@ public class SeleniumTestngTest extends BasicSetupTest {
 
         // Write your assertions in the after the steps of scenario are executed to validate results
         Assert.assertTrue(true);
+
     }
 
     // Write the rest of TEST METHODS according to the task here, each method checking one scenario described in README.md file
